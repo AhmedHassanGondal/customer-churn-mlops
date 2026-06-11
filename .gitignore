@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Testing / tooling
+.pytest_cache/
+.mypy_cache/
+.coverage
+
+# Model artifacts & MLflow runs (reproducible via `python -m churn.train`)
+models/
+mlruns/
+mlartifacts/
+mlflow.db
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# NOTE: data/telco_churn.csv is intentionally committed (small, openly
+# redistributable) so the project runs out of the box.
